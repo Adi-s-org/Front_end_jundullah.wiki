@@ -22,17 +22,3 @@ Rakib - Sign Up
 Rakib Asif - Login  
 Rafiu -  
 Nayeem -  
-
----
-
-**Note:** Please update progress in the next meeting.
-
-
-***Emon-Login Page
-
-***Rakib -Home Page
-
-***Rakib Asif-Sign Up
-*** Rafiu-
-
-***Nayeem-
