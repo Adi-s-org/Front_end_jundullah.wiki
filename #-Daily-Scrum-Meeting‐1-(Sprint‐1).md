@@ -1,5 +1,3 @@
-# Daily Scrum Meeting-1 (Sprint-1)
-
 **Location:** Google Meeting  
 **Meeting Time:** 15 mins  
 **Topic:** SDS  
