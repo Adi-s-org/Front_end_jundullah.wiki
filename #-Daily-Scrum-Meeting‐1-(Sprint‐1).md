@@ -1,20 +1,34 @@
-** Location:** Google Meeting  
-** Meeting Time:** 15 mins  
-** Topic:** SDS
+# Daily Scrum Meeting-1 (Sprint-1)
 
+**Location:** Google Meeting  
+**Meeting Time:** 15 mins  
+**Topic:** SDS  
 
-***Emon Biswas-Class Diagram,Use Case Diagram  (Completed)
+---
 
-***RakibHossain-Coding Standard, DFD (Completed)
+### Completed Tasks
 
-***Rakib Asif -ER Diagram,Coding Standard(Completed)
+Emon Biswas - Class Diagram, Use Case Diagram (Completed)  
+Rakib Hossain - Coding Standard, DFD (Completed)  
+Rakib Asif - ER Diagram, Coding Standard (Completed)  
+Rafiu - Sequence, Activity Diagram (Completed)  
+Nayeem - DFD, Component Diagram (Completed)  
 
-***Rafiu-Sequence,Activity Diagram (Completed)
+---
 
+### Next Task To-Do (Front-End)
 
-***Nayeem-DFD,Component Diagram (Completed)
+Tushar - Login Page  
+Emon - Home Page  
+Rakib - Sign Up  
+Rakib Asif - Login  
+Rafiu -  
+Nayeem -  
 
-***Next Task To-Do(Font-End): Tushar - Login Page
+---
+
+**Note:** Please update progress in the next meeting.
+
 
 ***Emon-Login Page
 
