@@ -16,7 +16,6 @@ Nayeem - DFD, Component Diagram (Completed)
 
 ### Next Task To-Do (Front-End)
 
-Tushar - Login Page  
 Emon - Home Page  
 Rakib - Sign Up  
 Rakib Asif - Login  
