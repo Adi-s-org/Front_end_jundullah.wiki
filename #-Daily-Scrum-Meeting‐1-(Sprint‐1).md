@@ -16,8 +16,8 @@ Nayeem - DFD, Component Diagram (Completed)
 
 ### Next Task To-Do (Front-End)
 
-Emon - Home Page  
+Emon - Login,Home Page,all prototype  
 Rakib - Sign Up  
-Rakib Asif - Login  
-Rafiu -  
-Nayeem -  
+Rakib Asif - Cap_Section
+Rafiu -  Panjabi_Section
+Nayeem -  Mat_Section
