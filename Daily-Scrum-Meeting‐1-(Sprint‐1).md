@@ -1,7 +1,7 @@
 *Location:* Google Meeting  
 *Meeting Time:* 15 mins  
 *Date:* 14 Aug 2025  
-*Topic:* WBS 
+*Topic:* WBS,Gantt Chart 
 
 ---
 
